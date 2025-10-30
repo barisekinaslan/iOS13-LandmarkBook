@@ -13,6 +13,7 @@
 		709AF7C52C206ED500AA64AB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 709AF7C32C206ED500AA64AB /* Main.storyboard */; };
 		709AF7C72C206ED600AA64AB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 709AF7C62C206ED600AA64AB /* Assets.xcassets */; };
 		709AF7CA2C206ED600AA64AB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 709AF7C82C206ED600AA64AB /* LaunchScreen.storyboard */; };
+		709AF7D22C2081D500AA64AB /* DetailsVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 709AF7D12C2081D500AA64AB /* DetailsVC.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +25,7 @@
 		709AF7C62C206ED600AA64AB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		709AF7C92C206ED600AA64AB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		709AF7CB2C206ED600AA64AB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		709AF7D12C2081D500AA64AB /* DetailsVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailsVC.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -63,6 +65,7 @@
 				709AF7C62C206ED600AA64AB /* Assets.xcassets */,
 				709AF7C82C206ED600AA64AB /* LaunchScreen.storyboard */,
 				709AF7CB2C206ED600AA64AB /* Info.plist */,
+				709AF7D12C2081D500AA64AB /* DetailsVC.swift */,
 			);
 			path = LandmarkBook;
 			sourceTree = "<group>";
@@ -139,6 +142,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				709AF7C22C206ED500AA64AB /* ViewController.swift in Sources */,
+				709AF7D22C2081D500AA64AB /* DetailsVC.swift in Sources */,
 				709AF7BE2C206ED500AA64AB /* AppDelegate.swift in Sources */,
 				709AF7C02C206ED500AA64AB /* SceneDelegate.swift in Sources */,
 			);
